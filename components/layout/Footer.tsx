@@ -140,11 +140,21 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Footer Bottom */}
+     {/* Footer Bottom */}
       <div className="bg-navy-dark border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col items-center justify-center text-center gap-1.5 text-xs text-gray-400">
           <p>© 2026 Greeny Hygiene Private Limited. All Rights Reserved.</p>
-          <p>Designed &amp; Developed for Greeny Hygiene Private Limited</p>
+          <p>
+            Designed &amp; Developed by{" "}
+            <a
+              href="https://www.yusuffux.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white hover:underline transition-colors"
+            >
+              Mohammed Yusuff
+            </a>
+          </p>
         </div>
       </div>
     </footer>
